@@ -66,7 +66,7 @@ section#skills ul {
   flex-direction: row;
   flex-wrap: wrap;
   gap: 2.5em;
-  padding: 2.5em 0 2.5em 0;
+  padding: 2.5em 1.2em;
   margin: 0;
   justify-content: center;
   align-items: center;
@@ -75,6 +75,8 @@ section#skills ul {
   border-radius: 0 !important;
   box-shadow: 0 0 0 4px #fff, 0 0 0 8px #ffd6e0;
   max-width: 1200px;
+  width: 100%;
+  box-sizing: border-box;
 }
 section#skills li {
   min-width: 220px;
@@ -188,7 +190,7 @@ a:hover {
   }
   section#skills ul {
     gap: 1.2em;
-    padding: 1em 0 1em 0;
+    padding: 1em 0.8em;
   }
   section#skills li {
     min-width: 120px;
@@ -322,10 +324,18 @@ section, .titlebar, .win95-banner, section#skills ul, section#skills li, footer 
   box-sizing: border-box;
 }
 @media (max-width: 1300px) {
-  section, section#skills ul, .win95-banner, .titlebar {
+  section, .win95-banner, .titlebar {
     max-width: 98vw;
-    padding-left: 1vw;
-    padding-right: 1vw;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  section#skills ul {
+    max-width: 100%;
+  }
+}
+@media (max-width: 800px) {
+  section {
+    max-width: calc(100vw - 3rem);
   }
 }
 .en {
